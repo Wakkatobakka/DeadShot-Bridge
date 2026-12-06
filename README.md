@@ -1,10 +1,10 @@
 # DeadShot Bridge
 
-![DeadShot Bridge](deadshot-bridge-preview.jpg)
+[![Watch Devil May Cry: DeadShot and the Skull Hiding in 84 KB on YouTube](deadshot-bridge-preview.jpg)](https://www.youtube.com/shorts/9F-HklxoYas)
 
 Play the preserved **Devil May Cry: DeadShot** mobile game on modern Android with original gameplay, audio, and touchscreen controls.
 
-**[Download v0.1.9 for Android](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/download/v0.1.9/DeadShot_Bridge_v0.1.9.apk)** · [Release notes](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/tag/v0.1.9)
+**[Download v0.1.9 for Android](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/download/v0.1.9/DeadShot_Bridge_v0.1.9.apk)** · [Watch on YouTube](https://www.youtube.com/shorts/9F-HklxoYas) · [Release notes](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/tag/v0.1.9)
 
 ## Install and play
 
