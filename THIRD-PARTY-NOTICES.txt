@@ -13,3 +13,11 @@ not affiliated with or endorsed by Capcom or NTT DOCOMO.
 
 The project includes independently written Android compatibility code and local
 conversion/build tooling. No repository-wide license has been selected yet.
+
+On-device game preparation
+
+The bridge uses Google's R8 / D8 compiler from Android SDK Build Tools
+35.0.0 to prepare verified, user-supplied game JARs locally. The APK
+includes the compiler license at assets/preparation/R8-LICENSE.txt.
+Android SDK Java API stubs are accompanied by the applicable libcore
+notices at assets/preparation/Android-libcore-NOTICES.txt.

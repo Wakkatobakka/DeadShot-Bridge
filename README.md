@@ -1,37 +1,20 @@
-
 # DeadShot Bridge
 
 ![DeadShot Bridge](deadshot-bridge-preview.jpg)
 
 Play the preserved **Devil May Cry: DeadShot** mobile game on modern Android with original gameplay, audio, and touchscreen controls.
 
-## Play with Omni Player
+**[Download v0.1.9 for Android](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/download/v0.1.9/DeadShot_Bridge_v0.1.9.apk)** · [Release notes](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/tag/v0.1.9)
 
-For a streamlined way to play **Devil May Cry: DeadShot**, I recommend **Omni Player**.
+## Install and play
 
-Omni includes this game's compatibility bridge and can import the complete compatible game archive directly, without the standalone Windows Payload Builder. Keep the original game files together as described in the guide below.
+1. Install the APK above. If you already have DeadShot Bridge, install over your current copy to keep your saves and imported game data.
+2. For first-time setup, open the app and tap **Import Game Data ZIP**.
+3. Choose the ZIP containing your DeadShot JAR and matching scratchpad (`.sp`). The app prepares the files on Android and opens the game.
 
-**[Download Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Game files and setup guide](https://github.com/Wakkatobakka/Omni-Player/blob/main/GAME_GUIDE.md#deadshot)**
+To manage the imported game data, open **⋮ → Game files** during play.
 
-Requires **Android 11+ / ARM64**. Original game files are not included.
-
-To use the dedicated standalone DeadShot Bridge app, follow the instructions below.
-
----
-
-## Quick Start
-
-1. Open the [v0.1.3 Release](https://github.com/Wakkatobakka/DeadShot-Bridge/releases/tag/v0.1.3).
-2. Download and install `DeadShot_Bridge_v0.1.3.apk` on your Android device.
-3. Download and extract `DeadShot_Bridge_Payload_Builder_v0.1.3.zip` on Windows.
-4. Run `RUN-PAYLOAD-BUILDER-WINDOWS.bat`.
-5. Select your compatible DeadShot `.jar` and `.sp` files.
-6. The builder creates `DeadShot_Data_for_DeadShot_Bridge_v0.1.3.zip`.
-7. Transfer the generated ZIP to your Android device.
-8. Open DeadShot Bridge and tap **IMPORT DEADSHOT DATA**.
-9. Select your ZIP. Once verified, tap **PLAY DEADSHOT**.
-
-**Note:** Original game files are not included. You'll need compatible Devil May Cry: DeadShot game data.
+You supply the original game data.
 
 ## Getting the Game Files
 
@@ -43,18 +26,9 @@ The original **Devil May Cry: DeadShot** mobile game can be found through Keitai
 
 Inside Keitai World Launcher, locate **Devil May Cry: DeadShot** and obtain the compatible game files.
 
-### Required Files
+### Required files
 
-The Payload Builder requires:
-
-- DeadShot `.jar` file
-- Matching DeadShot `.sp` file
-
-Both files are required. The `.jam` file is not needed.
-
-The Payload Builder will verify your files and prepare the Android import ZIP automatically.
-
-All preparation and importing happen locally.
+Keep the original DeadShot JAR and its matching `.sp` file together in one ZIP. The JAM descriptor may stay with them. Existing verified Payload Builder ZIPs still import.
 
 ## What Works
 
@@ -62,7 +36,7 @@ All preparation and importing happen locally.
 - Graphics and game audio
 - Custom touchscreen controls
 - Full original phone keypad
-- Automatic control layouts based on the game's current mode
+- Eight-way combat movement, English softkey labels, and adjustable haptics
 - Pause and resume
 - Persistent game saving in tested gameplay
 - Offline gameplay after importing
@@ -70,26 +44,24 @@ All preparation and importing happen locally.
 
 ## Controls
 
-DeadShot Bridge includes a custom two-handed touchscreen layout designed specifically for the game.
-
-- Directional controls support the game's four-way and eight-way movement modes.
-- The main action button changes between **ATTACK** and **DIR LOCK** depending on the game's attack mode.
-- Menu controls adjust automatically.
-- The **Keypad** option provides access to the complete original phone keypad.
-
-The controls follow DeadShot's original input behavior rather than replacing it with a different control system.
+- The custom pad moves in **eight directions during combat** in all four of DeadShot's control types.
+- The main action button changes between **Attack** and **Lock Facing** according to the game's control type. **OK** is available separately for menus.
+- Tap **Original Keypad** in the top bar for the full phone keypad. Tap **Custom Controls** there to switch back. Both layouts show English softkey labels for the current screen.
+- Open **⋮ → Game rumble** for **Off**, **Light**, **Firm**, and **Test Rumble**.
 
 ## Compatibility
 
-DeadShot Bridge v0.1.3 supports **Android 8.0 or newer**.
+DeadShot Bridge requires **Android 8.0 or newer**. v0.1.9 was tested in gameplay on an Android phone. Earlier builds were tested on a Samsung Galaxy S25 Ultra running Android 16. Full playthrough testing is pending.
 
-Tested on a **Samsung Galaxy S25 Ultra running Android 16**.
+## Play with Omni Player
 
-Gameplay, controls, audio, importing, and save behavior have been tested successfully.
+For a streamlined way to play **Devil May Cry: DeadShot**, I recommend **Omni Player**.
 
-**This is a pre-release.** A complete start-to-finish playthrough has not yet been verified, so later-game issues may still exist.
+Omni includes this game's compatibility bridge and can import the complete compatible game archive directly. Use the same compatible game files described above.
 
-Compatibility with other Android devices and versions may vary.
+**[Download Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Game files and setup guide](https://github.com/Wakkatobakka/Omni-Player/blob/main/GAME_GUIDE.md#deadshot)**
+
+Requires **Android 11+ / ARM64**. Original game files are not included.
 
 ## About This Project
 
